@@ -1,0 +1,3 @@
+{"required":true,"package":"wild.visuals.mixin","compatibilityLevel":"JAVA_21",
+"client":["SkyMixin","FogMixin","TimeMixin","HandMixin","HideMixin","FovMixin","NameMixin","TabMixin","LabelMixin","CapeMixin","PoseMixin"],
+"injectors":{"defaultRequire":1}}
